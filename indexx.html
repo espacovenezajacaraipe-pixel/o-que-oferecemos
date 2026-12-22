@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espaço Veneza — Eventos &amp; Celebrações</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emeraldDeep: '#0f1e1f',
+            emeraldMid: '#16292a',
+            emeraldCard: '#122324',
+            gold: '#d4a853',
+            goldLight: '#e8c77b',
+            goldDark: '#a98032',
+            ivory: '#f7f2e7',
+            ivoryMuted: '#c8c0af',
+          },
+          fontFamily: {
+            display: ['"Cinzel"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background: radial-gradient(circle at top center, #1b3436 0%, #0f1e1f 55%, #091314 100%);
+      color: #f7f2e7;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    @media (min-width: 768px) {
+      .desktop-frame-active .app-shell {
+        max-width: 460px;
+        margin: 24px auto;
+        border-radius: 36px;
+        border: 2px solid rgba(212, 168, 83, 0.35);
+        box-shadow: 0 28px 70px -16px rgba(0, 0, 0, 0.7), 0 0 40px -15px rgba(212, 168, 83, 0.2);
+        overflow: hidden;
+      }
+    }
+  </style>
+</head>
+<body class="desktop-frame-active min-h-screen antialiased">
+  <div class="hidden md:flex items-center justify-center gap-3 pt-4 text-xs text-ivoryMuted">
+    <span>Visualização:</span>
+    <button
+      type="button"
+      id="btnFrameMobile"
+      class="px-3.5 py-1.5 rounded-full bg-gold text-emeraldDeep font-semibold transition cursor-pointer"
+    >
+      Moldura Linktree (Mobile)
+    </button>
+    <button
+      type="button"
+      id="btnFrameFull"
+      class="px-3.5 py-1.5 rounded-full bg-emeraldMid text-ivory border border-gold/30 font-medium hover:border-gold transition cursor-pointer"
+    >
+      Largura Fluida
+    </button>
+  </div>
+
+  <main class="app-shell w-full max-w-2xl mx-auto bg-gradient-to-b from-emeraldMid via-emeraldDeep to-[#0a1516] min-h-screen md:min-h-0 flex flex-col">
+    <!-- Cabeçalho -->
+    <header class="px-5 pt-7 pb-6 text-center border-b border-gold/25 bg-[radial-gradient(ellipse_at_top,_rgba(212,168,83,0.14)_0%,_rgba(15,30,31,0)_70%)]">
+      <div class="flex justify-center">
+        <svg viewBox="0 0 320 148" class="w-72 h-auto" role="img" aria-label="Logotipo Espaço Veneza - Eventos e Celebrações">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f3dca1" />
+              <stop offset="50%" stop-color="#d4a853" />
+              <stop offset="100%" stop-color="#a98032" />
+            </linearGradient>
+          </defs>
+          <path d="M88 64 A72 56 0 0 1 232 64" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+          <path d="M86 64 C70 46 42 46 38 57 C36 62 43 66 49 62 C52 59 50 54 45 55" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M234 64 C250 46 278 46 282 57 C284 62 277 66 271 62 C268 59 270 54 275 55" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" />
+          <g fill="url(#goldGrad)" opacity="0.95">
+            <rect x="96" y="47" width="22" height="14" rx="1" />
+            <polygon points="94,47 107,40 120,47" />
+            <rect x="120" y="43" width="20" height="18" rx="1" />
+            <path d="M143 44 C143 32 150 26 158 26 C166 26 173 32 173 44 Z" />
+            <rect x="157" y="19" width="2" height="7" />
+            <circle cx="158" cy="18.5" r="1.4" />
+            <rect x="142" y="44" width="32" height="17" rx="1" />
+            <rect x="180" y="27" width="11" height="34" rx="0.5" />
+            <polygon points="178,27 185.5,14 193,27" />
+            <rect x="195" y="44" width="29" height="17" rx="1" />
+            <polygon points="193,44 209.5,38 226,44" />
+          </g>
+          <path d="M127 59 Q158 72 190 57 L193 53 Q160 66 130 55 Z" fill="url(#goldGrad)" />
+          <line x1="48" y1="84" x2="99" y2="84" stroke="url(#goldGrad)" stroke-width="1" opacity="0.85" />
+          <text x="160" y="88" text-anchor="middle" fill="url(#goldGrad)" font-family="'Cinzel', Georgia, serif" font-size="14" font-weight="600" letter-spacing="6">ESPAÇO</text>
+          <line x1="221" y1="84" x2="272" y2="84" stroke="url(#goldGrad)" stroke-width="1" opacity="0.85" />
+          <text x="160" y="119" text-anchor="middle" fill="url(#goldGrad)" font-family="'Cinzel', Georgia, serif" font-size="36" font-weight="700" letter-spacing="4">VENEZA</text>
+          <text x="160" y="136" text-anchor="middle" fill="#e8c77b" font-family="'Inter', sans-serif" font-size="8.5" font-weight="500" letter-spacing="3.2" opacity="0.92">EVENTOS &amp; CELEBRAÇÕES</text>
+        </svg>
+      </div>
+      <h1 class="mt-2 font-serif text-2xl font-bold text-goldLight">
+        O Seu Refúgio Perfeito para Lazer, Eventos e Comunhão
+      </h1>
+      <p class="mt-1.5 text-xs text-ivoryMuted">
+        Serra - ES • Até 40 pessoas com conforto e privacidade
+      </p>
+    </header>
+
+    <div class="px-4 py-5 space-y-4 flex-1">
+      <!-- Galeria Real do Espaço -->
+      <section class="bg-emeraldCard/90 rounded-2xl p-4 border border-gold/25 shadow-lg">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-serif text-xl font-semibold text-goldLight">Fotos reais do espaço</h2>
+          <span class="text-[10px] font-semibold uppercase tracking-widest text-gold bg-gold/10 border border-gold/25 px-2.5 py-0.5 rounded-full">
+            Toque para ampliar
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <figure class="rounded-xl overflow-hidden border border-gold/30 bg-emeraldDeep">
+            <img
+              src="piscina.jpeg"
+              alt="Piscina com cascata e área de spa no Espaço Veneza"
+              class="photo-trigger w-full h-56 object-cover cursor-pointer hover:scale-[1.02] transition"
+            />
+            <figcaption class="p-2.5 text-xs text-ivoryMuted">
+              <strong class="text-goldLight block">Piscina com Cascata &amp; SPA</strong>
+              Área ampla para refrescar, celebrar e reunir a família.
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-xl overflow-hidden border border-gold/30 bg-emeraldDeep">
+            <img
+              src="area-gourmet.jpeg"
+              alt="Área gourmet, churrasqueira, balcão e gramado no Espaço Veneza"
+              class="photo-trigger w-full h-56 object-cover cursor-pointer hover:scale-[1.02] transition"
+            />
+            <figcaption class="p-2.5 text-xs text-ivoryMuted">
+              <strong class="text-goldLight block">Área Gourmet &amp; Gramado</strong>
+              Churrasqueira, balcão, cobertura e espaço externo.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Sobre o Espaço -->
+      <section class="bg-emeraldCard/90 rounded-2xl p-4 border border-gold/25 shadow-lg">
+        <h2 class="font-serif text-xl font-semibold text-goldLight mb-2">Sobre este espaço</h2>
+        <p class="text-sm text-ivoryMuted leading-relaxed">
+          Seja para celebrar momentos em família, realizar um almoço com amigos ou promover um encontro especial de fé,
+          o <strong class="text-ivory">Espaço Veneza</strong> oferece conforto, estrutura completa e tranquilidade.
+          Localizado em bairro tranquilo, seguro e de fácil acesso, próximo da praia, acomoda até <strong class="text-goldLight">40 pessoas</strong>.
+        </p>
+      </section>
+
+      <!-- O que o Espaço Oferece -->
+      <section class="bg-emeraldCard/90 rounded-2xl p-4 border border-gold/25 shadow-lg">
+        <h2 class="font-serif text-xl font-semibold text-goldLight mb-3">O que o espaço oferece</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+          <div class="p-3.5 rounded-xl bg-emeraldDeep/80 border border-gold/20">
+            <div class="font-semibold text-goldLight text-sm mb-1">Piscina Grande com Cascata &amp; SPA</div>
+            <p class="text-ivoryMuted leading-relaxed">Ideal para relaxar nos dias quentes, batismos e momentos de comunhão.</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-emeraldDeep/80 border border-gold/20">
+            <div class="font-semibold text-goldLight text-sm mb-1">Som 1900W &amp; Projetor</div>
+            <p class="text-ivoryMuted leading-relaxed">Caixa de som de 1900W e projetor para homenagens, vídeos, pregações e eventos.</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-emeraldDeep/80 border border-gold/20 sm:col-span-2">
+            <div class="font-semibold text-goldLight text-sm mb-1">Área Gourmet &amp; Utensílios de Cozinha</div>
+            <p class="text-ivoryMuted leading-relaxed">
+              Churrasqueira, fogão e forno a lenha, fogão a gás, freezer vertical e <strong class="text-ivory">utensílios de cozinha</strong> para o dia a dia.
+            </p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-emeraldDeep/80 border border-gold/20">
+            <div class="font-semibold text-goldLight text-sm mb-1">Infraestrutura &amp; Comodidades</div>
+            <p class="text-ivoryMuted leading-relaxed">Jogos de mesas e cadeiras e 01 banheiro na área social.</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-emeraldDeep/80 border border-gold/20">
+            <div class="font-semibold text-goldLight text-sm mb-1">Pet Friendly</div>
+            <p class="text-ivoryMuted leading-relaxed">Seu animal de estimação é super bem-vindo!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Transparência & Contrato -->
+      <section class="bg-ivory text-emeraldDeep rounded-2xl p-5 shadow-xl border-2 border-gold">
+        <p class="font-serif text-2xl font-bold text-emeraldDeep leading-snug">
+          O que falta é apenas você levar muita diversão.
+        </p>
+        <p class="mt-2 text-sm text-[#3a4a48] leading-relaxed">
+          Para total transparência e sem surpresas, <strong class="text-emeraldDeep">tudo o que existe no espaço vai listado no contrato</strong>.
+          Em caso de dúvidas sobre itens, regras ou disponibilidade de datas, fale diretamente com o anfitrião.
+        </p>
+
+        <div class="mt-4 grid grid-cols-1 gap-2.5">
+          <a
+            href="https://wa.me/5527999286987?text=Ol%C3%A1!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20do%20Espa%C3%A7o%20Veneza%20e%20gostaria%20de%20tirar%20d%C3%BAvidas%20e%20consultar%20a%20agenda."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full py-3.5 px-4 rounded-xl bg-emeraldDeep hover:bg-[#1a3436] text-goldLight border border-gold/60 font-semibold text-sm text-center transition"
+          >
+            Consultar o anfitrião no WhatsApp
+          </a>
+          <a
+            href="https://espacovenezajacaraipe-pixel.github.io/espaco-veneza-calculadora/?v=3"
+            class="w-full py-2.5 px-4 rounded-xl bg-transparent hover:bg-emeraldDeep/5 text-emeraldDeep border border-emeraldDeep/30 font-semibold text-xs text-center transition"
+          >
+            Abrir calculadora de orçamento
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="px-5 py-4 text-center text-[11px] text-ivoryMuted/80 border-t border-gold/20 bg-[#0b1718]">
+      <span class="text-goldLight font-medium">Espaço Veneza — Eventos &amp; Celebrações</span><br />
+      Itens conferidos e listados no contrato • Disponibilidade sob consulta.
+    </footer>
+  </main>
+
+  <!-- Lightbox para ampliar fotos -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/85 items-center justify-center p-4">
+    <div class="relative max-w-2xl w-full">
+      <button
+        type="button"
+        id="closeLightbox"
+        class="mb-2 ml-auto block px-3.5 py-1.5 rounded-full bg-gold text-emeraldDeep text-xs font-bold cursor-pointer"
+      >
+        Fechar ✕
+      </button>
+      <img id="lightboxImg" src="" alt="" class="w-full max-h-[80vh] object-contain rounded-2xl border border-gold/40" />
+    </div>
+  </div>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('.photo-trigger').forEach((img) => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      });
+    });
+    document.getElementById('closeLightbox').addEventListener('click', () => {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    });
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      }
+    });
+
+    document.getElementById('btnFrameMobile').addEventListener('click', () => {
+      document.body.classList.add('desktop-frame-active');
+      document.getElementById('btnFrameMobile').className = 'px-3.5 py-1.5 rounded-full bg-gold text-emeraldDeep font-semibold transition cursor-pointer';
+      document.getElementById('btnFrameFull').className = 'px-3.5 py-1.5 rounded-full bg-emeraldMid text-ivory border border-gold/30 font-medium hover:border-gold transition cursor-pointer';
+    });
+    document.getElementById('btnFrameFull').addEventListener('click', () => {
+      document.body.classList.remove('desktop-frame-active');
+      document.getElementById('btnFrameFull').className = 'px-3.5 py-1.5 rounded-full bg-gold text-emeraldDeep font-semibold transition cursor-pointer';
+      document.getElementById('btnFrameMobile').className = 'px-3.5 py-1.5 rounded-full bg-emeraldMid text-ivory border border-gold/30 font-medium hover:border-gold transition cursor-pointer';
+    });
+  </script>
+</body>
+</html>
